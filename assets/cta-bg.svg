@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMax slice">
+  <!-- Uno Capital — fundo da CTA final: mesmos feixes do hero, irradiando do centro inferior para cima -->
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000A18"/>
+      <stop offset=".55" stop-color="#001024"/>
+      <stop offset="1" stop-color="#00142C"/>
+    </linearGradient>
+
+    <!-- Gradientes ao longo do feixe (coordenadas locais: origem no ponto de irradiação, feixe subindo em -y) -->
+    <linearGradient id="beamBlue" x1="0" y1="0" x2="0" y2="-1300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F86B8"/>
+      <stop offset=".78" stop-color="#2B5C8A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamDeep" x1="0" y1="0" x2="0" y2="-1300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B5C8A"/>
+      <stop offset=".85" stop-color="#2B5C8A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamGold" x1="0" y1="0" x2="0" y2="-1300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8BC7E"/>
+      <stop offset=".22" stop-color="#C98E4C" stop-opacity=".8"/>
+      <stop offset=".6" stop-color="#8C5E2E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="0" y2="-800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9CC0E0"/>
+      <stop offset=".8" stop-color="#9CC0E0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="streakGold" x1="0" y1="0" x2="0" y2="-650" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2DDB6"/>
+      <stop offset=".8" stop-color="#B8925A" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="blurXL" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="130"/></filter>
+    <filter id="blurL" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="45"/></filter>
+    <filter id="blurM" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="blurS" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="blurXS" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1440" height="720" fill="url(#base)"/>
+
+  <!-- Brilho de origem no centro inferior -->
+  <ellipse cx="720" cy="820" rx="760" ry="420" fill="#2B5C8A" opacity=".95" filter="url(#blurXL)"/>
+
+  <!-- Todos os feixes partem de (720, 860), abaixo da borda, e abrem em leque simétrico.
+       Faixas largas e bem desfocadas, como no hero. -->
+  <g transform="translate(720 860)">
+    <!-- Feixes externos -->
+    <g style="mix-blend-mode:screen" opacity=".4">
+      <g transform="rotate(-62)"><rect x="-150" y="-1300" width="300" height="1300" fill="url(#beamDeep)" filter="url(#blurL)"/></g>
+      <g transform="rotate(62)"><rect x="-150" y="-1300" width="300" height="1300" fill="url(#beamDeep)" filter="url(#blurL)"/></g>
+    </g>
+    <g style="mix-blend-mode:screen" opacity=".55">
+      <g transform="rotate(-42)"><rect x="-130" y="-1300" width="260" height="1300" fill="url(#beamBlue)" filter="url(#blurL)"/></g>
+      <g transform="rotate(42)"><rect x="-130" y="-1300" width="260" height="1300" fill="url(#beamBlue)" filter="url(#blurL)"/></g>
+    </g>
+
+    <!-- Feixes intermediários -->
+    <g style="mix-blend-mode:screen" opacity=".5">
+      <g transform="rotate(-22)"><rect x="-140" y="-1300" width="280" height="1300" fill="url(#beamDeep)" filter="url(#blurL)"/></g>
+      <g transform="rotate(22)"><rect x="-140" y="-1300" width="280" height="1300" fill="url(#beamDeep)" filter="url(#blurL)"/></g>
+    </g>
+
+    <!-- Feixe central dourado, curto para não competir com o texto -->
+    <g style="mix-blend-mode:screen" opacity=".45">
+      <rect x="-120" y="-1100" width="240" height="1100" fill="url(#beamGold)" filter="url(#blurL)"/>
+    </g>
+    <ellipse cx="0" cy="-40" rx="320" ry="140" fill="#C98E4C" opacity=".3" filter="url(#blurXL)"/>
+
+    <!-- Raios finos, também desfocados -->
+    <g style="mix-blend-mode:screen" opacity=".6">
+      <g transform="rotate(-10)"><rect x="-3" y="-760" width="6" height="760" fill="url(#streakGold)" filter="url(#blurS)"/></g>
+      <g transform="rotate(10)"><rect x="-3" y="-760" width="6" height="760" fill="url(#streakGold)" filter="url(#blurS)"/></g>
+      <g transform="rotate(-32)"><rect x="-3" y="-900" width="6" height="900" fill="url(#streak)" filter="url(#blurS)"/></g>
+      <g transform="rotate(32)"><rect x="-3" y="-900" width="6" height="900" fill="url(#streak)" filter="url(#blurS)"/></g>
+    </g>
+  </g>
+
+  <!-- Véus longos -->
+  <g style="mix-blend-mode:screen" opacity=".22">
+    <ellipse cx="300" cy="420" rx="70" ry="620" transform="rotate(-50 300 420)" fill="#2B5C8A" filter="url(#blurL)"/>
+    <ellipse cx="1140" cy="420" rx="70" ry="620" transform="rotate(50 1140 420)" fill="#2B5C8A" filter="url(#blurL)"/>
+  </g>
+</svg>

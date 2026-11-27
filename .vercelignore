@@ -1,0 +1,15 @@
+# Arquivos de trabalho que não fazem parte do site publicado
+index.v40-antes-da-refatoracao.html
+uno_capital_v36.html
+uno_capital_v37.html
+referencia-veritas.htm
+uno-capital-home-copy.md
+README.txt
+assets/imoveis-hero-source.png
+assets/cta-bg.svg
+# Originais substituídos por WebP em assets/img/ (ficam na pasta como fonte, mas não vão para o site)
+assets/imoveis-hero.jpg
+assets/hero-bg.svg
+# Sem uso em nenhuma página
+assets/cliente-familia.jpg
+assets/logo.svg

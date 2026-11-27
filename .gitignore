@@ -1,0 +1,9 @@
+.vercel
+
+# Página de referência salva (73 MB), não faz parte do site
+referencia-veritas.htm
+# Sistema
+Thumbs.db
+.DS_Store
+.env*
+*.log
